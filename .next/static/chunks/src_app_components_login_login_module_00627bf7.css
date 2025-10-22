@@ -1,0 +1,54 @@
+/* [project]/src/app/components/login/login.module.css [app-client] (css) */
+.login-module__3o7H_q__container {
+  background-color: #f2f2f2;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  display: flex;
+}
+
+.login-module__3o7H_q__form {
+  text-align: center;
+  background: #fff;
+  border-radius: 8px;
+  width: 300px;
+  padding: 2rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .2);
+}
+
+.login-module__3o7H_q__form h2 {
+  color: #333;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.login-module__3o7H_q__input {
+  color: #000;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: .5rem;
+  display: block;
+}
+
+.login-module__3o7H_q__input::placeholder {
+  color: #999;
+}
+
+.login-module__3o7H_q__button {
+  color: #fff;
+  cursor: pointer;
+  background-color: #0070f3;
+  border: none;
+  border-radius: 4px;
+  width: 100%;
+  padding: .5rem;
+}
+
+.login-module__3o7H_q__button:hover {
+  background-color: #005bb5;
+}
+
+/*# sourceMappingURL=src_app_components_login_login_module_00627bf7.css.map*/

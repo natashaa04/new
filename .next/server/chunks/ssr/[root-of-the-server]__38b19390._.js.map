@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 15, "column": 0}, "map": {"version":3,"sources":["file:///home/developer/Desktop/NextData/client/src/app/page.tsx"],"sourcesContent":["import Image from \"next/image\";\nimport Login from \"./login/Login\";\n\nexport default function Home() {\n  return (\n<div>\n  NEXT APP   \n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;;;AAGe,SAAS;IACtB,qBACF,8OAAC;kBAAI;;;;;;AAIL","debugId":null}}]
+}

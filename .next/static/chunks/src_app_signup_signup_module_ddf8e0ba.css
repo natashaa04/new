@@ -1,0 +1,63 @@
+/* [project]/src/app/signup/signup.module.css [app-client] (css) */
+.signup-module__8Fjwta__container {
+  color: #000;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .1);
+}
+
+.signup-module__8Fjwta__heading {
+  color: #333;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.signup-module__8Fjwta__input, .signup-module__8Fjwta__select {
+  box-sizing: border-box;
+  color: #000;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 8px;
+  font-size: 14px;
+}
+
+.signup-module__8Fjwta__input::placeholder {
+  color: #888;
+}
+
+.signup-module__8Fjwta__button {
+  color: #000;
+  cursor: pointer;
+  background-color: #0070f3;
+  border: 1px solid #000;
+  border-radius: 4px;
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.signup-module__8Fjwta__button:hover {
+  background-color: #005bb5;
+}
+
+.signup-module__8Fjwta__message {
+  text-align: center;
+  color: red;
+  margin-top: 12px;
+}
+
+body {
+  background-color: #f8f8f8;
+  margin: 0;
+  padding: 0;
+}
+
+/*# sourceMappingURL=src_app_signup_signup_module_ddf8e0ba.css.map*/

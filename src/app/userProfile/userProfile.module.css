@@ -1,0 +1,140 @@
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 25px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.heading {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.photoSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.photoWrapper {
+  position: relative;
+  width: 150px;
+  height: 150px;
+}
+
+.profileImg {
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ccc;
+  transition: 0.3s;
+}
+
+.profileImg:hover {
+  transform: scale(1.05);
+  border-color: #0070f3;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.uploadLabel {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  background-color: #0070f3;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.uploadLabel:hover {
+  background-color: #005bb5;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px 25px;
+  margin-top: 25px;
+}
+
+.details label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+  color: #444;
+  font-size: 0.9rem;
+}
+
+.details input select{
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  transition: 0.2s;
+}
+
+.details input:focus {
+  border-color: #0070f3;
+  outline: none;
+}
+
+.buttonGroup {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.saveButton,
+.deleteButton {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.saveButton {
+  background-color: #0070f3;
+  color: white;
+}
+
+.saveButton:hover {
+  background-color: #005bb5;
+}
+
+.deleteButton {
+  background-color: #e63946;
+  color: white;
+}
+
+.deleteButton:hover {
+  background-color: #c82333;
+}
+
+@media (max-width: 600px) {
+  .details {
+    grid-template-columns: 1fr;
+  }
+}

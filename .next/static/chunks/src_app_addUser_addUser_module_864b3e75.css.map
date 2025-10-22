@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///home/developer/Desktop/NextData/client/src/app/addUser/addUser.module.css"],"sourcesContent":["\n.container {\n  max-width: 400px;\n  margin: 50px auto;\n  padding: 20px;\n  background-color: #ffffff; \n  border: 1px solid #ccc;\n  border-radius: 8px;\n  font-family: Arial, sans-serif;\n  box-shadow: 0 2px 6px rgba(0,0,0,0.1);\n  color: #000; \n}\n\n\n.heading {\n color: #333; \n  margin-bottom: 1.5rem;\n  font-size: 1.5rem;\n}\n\n.input, .select {\n  width: 100%;\n  padding: 8px;\n  margin-bottom: 15px;\n  border: 1px solid #ccc;\n  border-radius: 4px;\n  font-size: 14px;\n  box-sizing: border-box;\n  color: #000; \n  background-color: #fff; \n}\n\n.input::placeholder {\n  color: #888; \n}\n\n\n.button {\n  width: 100%;\n  padding: 10px;\n  border: 1px solid #000;\n  background-color: #0070f3;\n  color: #000;\n  border-radius: 4px;\n  cursor: pointer;\n  font-size: 14px;\n}\n\n.button:hover {\n  background-color: #005bb5;\n}\n\n\n.message {\n  text-align: center;\n  margin-top: 12px;\n  color: green;\n}\n\n\nbody {\n  background-color: #f8f8f8; \n  margin: 0;\n  padding: 0;\n}\n"],"names":[],"mappings":"AACA;;;;;;;;;;;;AAaA;;;;;;AAMA;;;;;;;;;;;;AAYA;;;;AAKA;;;;;;;;;;;AAWA;;;;AAKA;;;;;;AAOA","debugId":null}}]
+}

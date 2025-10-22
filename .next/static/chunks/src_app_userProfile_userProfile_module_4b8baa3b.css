@@ -1,0 +1,142 @@
+/* [project]/src/app/userProfile/userProfile.module.css [app-client] (css) */
+.userProfile-module__sF7onW__container {
+  background: #fff;
+  border-radius: 12px;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, .1);
+}
+
+.userProfile-module__sF7onW__heading {
+  text-align: center;
+  color: #333;
+  margin-top: 15px;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.userProfile-module__sF7onW__photoSection {
+  flex-direction: column;
+  align-items: center;
+  display: flex;
+}
+
+.userProfile-module__sF7onW__photoWrapper {
+  width: 150px;
+  height: 150px;
+  position: relative;
+}
+
+.userProfile-module__sF7onW__profileImg {
+  object-fit: cover;
+  border: 3px solid #ccc;
+  border-radius: 50%;
+  transition: all .3s;
+}
+
+.userProfile-module__sF7onW__profileImg:hover {
+  border-color: #0070f3;
+  transform: scale(1.05);
+}
+
+.userProfile-module__sF7onW__overlay {
+  color: #333;
+  background: rgba(255, 255, 255, .7);
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  font-size: .9rem;
+  display: flex;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.userProfile-module__sF7onW__uploadLabel {
+  color: #fff;
+  cursor: pointer;
+  background-color: #0070f3;
+  border-radius: 20px;
+  margin-top: 10px;
+  padding: 6px 14px;
+  font-size: .9rem;
+  transition: all .3s;
+}
+
+.userProfile-module__sF7onW__uploadLabel:hover {
+  background-color: #005bb5;
+}
+
+.userProfile-module__sF7onW__details {
+  grid-template-columns: 1fr 1fr;
+  gap: 15px 25px;
+  margin-top: 25px;
+  display: grid;
+}
+
+.userProfile-module__sF7onW__details label {
+  color: #444;
+  flex-direction: column;
+  font-size: .9rem;
+  font-weight: 500;
+  display: flex;
+}
+
+.userProfile-module__sF7onW__details input select {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-top: 4px;
+  padding: 8px;
+  font-size: .9rem;
+  transition: all .2s;
+}
+
+.userProfile-module__sF7onW__details input:focus {
+  border-color: #0070f3;
+  outline: none;
+}
+
+.userProfile-module__sF7onW__buttonGroup {
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+  display: flex;
+}
+
+.userProfile-module__sF7onW__saveButton, .userProfile-module__sF7onW__deleteButton {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: .95rem;
+  transition: all .3s;
+}
+
+.userProfile-module__sF7onW__saveButton {
+  color: #fff;
+  background-color: #0070f3;
+}
+
+.userProfile-module__sF7onW__saveButton:hover {
+  background-color: #005bb5;
+}
+
+.userProfile-module__sF7onW__deleteButton {
+  color: #fff;
+  background-color: #e63946;
+}
+
+.userProfile-module__sF7onW__deleteButton:hover {
+  background-color: #c82333;
+}
+
+@media (max-width: 600px) {
+  .userProfile-module__sF7onW__details {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*# sourceMappingURL=src_app_userProfile_userProfile_module_4b8baa3b.css.map*/

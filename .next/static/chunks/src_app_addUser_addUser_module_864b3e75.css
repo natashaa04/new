@@ -1,0 +1,63 @@
+/* [project]/src/app/addUser/addUser.module.css [app-client] (css) */
+.addUser-module__LfgR8G__container {
+  color: #000;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .1);
+}
+
+.addUser-module__LfgR8G__heading {
+  color: #333;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.addUser-module__LfgR8G__input, .addUser-module__LfgR8G__select {
+  box-sizing: border-box;
+  color: #000;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 8px;
+  font-size: 14px;
+}
+
+.addUser-module__LfgR8G__input::placeholder {
+  color: #888;
+}
+
+.addUser-module__LfgR8G__button {
+  color: #000;
+  cursor: pointer;
+  background-color: #0070f3;
+  border: 1px solid #000;
+  border-radius: 4px;
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.addUser-module__LfgR8G__button:hover {
+  background-color: #005bb5;
+}
+
+.addUser-module__LfgR8G__message {
+  text-align: center;
+  color: green;
+  margin-top: 12px;
+}
+
+body {
+  background-color: #f8f8f8;
+  margin: 0;
+  padding: 0;
+}
+
+/*# sourceMappingURL=src_app_addUser_addUser_module_864b3e75.css.map*/
