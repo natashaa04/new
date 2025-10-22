@@ -75,6 +75,7 @@ export default function Dashboard() {
           </li>
         ))}
       </ul>
+      <button>new button</button>
     </div>
   );
 }
