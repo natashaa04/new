@@ -38,6 +38,7 @@ export default function Login() {
         </p>
         {isError && <p className={styles.message}>invalid email or password</p>}
       </form>
+      <button>new button</button>
     </div>
   );
 }
